@@ -52,7 +52,7 @@ You don't want to start your project and then find that it is insecure and can b
 
 This is very important because technology is not something static. Technology changes every day, updated and adapted. 
 
-So, you should first know the latest [web development trends](https://blog.archive.org/2023/08/11/dweb-fellows-2023-lighting-the-path-towards-a-better-web/) for the next few years and consider whether it is worth hiring someone for your project. 
+So, you should first know the latest [web development trends](http://github.com) for the next few years and consider whether it is worth hiring someone for your project. 
 
 This way, you can ensure the flexibility and scalability of your chosen modern web development technology stack to keep your project relevant through all stages of change.
 
